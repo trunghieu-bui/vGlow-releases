@@ -32,7 +32,7 @@ Bạn có thể chia sẻ đường dẫn tải chính thức của Phần mềm
 4.1. Toàn bộ quá trình nhận diện khuôn mặt được xử lý trên máy của bạn. Phần mềm không gửi hình ảnh hay dữ liệu khuôn mặt tới máy chủ của Tác giả hoặc bất kỳ bên nào.
 4.2. Phần mềm ghi tệp nhật ký kỹ thuật trên máy tại %APPDATA%\vGlow\logs. Chỉ khi bạn bật chế độ gỡ lỗi nhận diện, Phần mềm mới lưu thêm ảnh cắt khuôn mặt trên máy (tự xoá, chỉ giữ 3 phiên gần nhất).
 4.3. Hình ảnh khuôn mặt là dữ liệu cá nhân. Bạn (hoặc tổ chức của bạn) là bên quyết định việc xử lý hình ảnh của những người xuất hiện trên sóng và chịu trách nhiệm tuân thủ pháp luật về bảo vệ dữ liệu cá nhân. Khi gửi nhật ký cho người hỗ trợ, hãy kiểm tra và loại bỏ dữ liệu không cần thiết.
-4.4. Kiểm tra bản mới: nếu bật (mặc định bật, tắt được ở menu ⋮ > Cài đặt), Phần mềm gửi yêu cầu tới GitHub tối đa 1 lần / ngày để đọc số phiên bản mới nhất. Yêu cầu này không kèm dữ liệu cá nhân, hình ảnh hay thông tin cấu hình; như mọi kết nối Internet, GitHub nhận được địa chỉ IP của bạn.
+4.4. Kiểm tra và cập nhật bản mới: Phần mềm không tự kết nối Internet. Chỉ khi bạn bấm "Kiểm tra bản mới" (menu ⋮), Phần mềm đọc thông tin bản phát hành mới nhất trên GitHub; chỉ khi bạn bấm "Tải và cài", Phần mềm tải bộ cài từ GitHub, kiểm tra mã SHA-256 do GitHub công bố rồi chạy bộ cài sau khi bạn đồng ý. Các yêu cầu này không kèm dữ liệu cá nhân, hình ảnh hay thông tin cấu hình; như mọi kết nối Internet, GitHub nhận được địa chỉ IP của bạn.
 
 5. KHÔNG BẢO ĐẢM VÀ GIỚI HẠN TRÁCH NHIỆM
 5.1. Phần mềm được cung cấp "NGUYÊN TRẠNG" ("AS IS"), không kèm bất kỳ bảo đảm nào, rõ ràng hay ngụ ý, bao gồm nhưng không giới hạn bảo đảm về khả năng thương mại, sự phù hợp cho một mục đích cụ thể, hay việc không có lỗi.
@@ -86,7 +86,7 @@ You may share the official download link of the Software with others.
 4.1. All face detection is processed on your computer. The Software does not send images or face data to the Author's servers or to any other party.
 4.2. The Software writes technical log files on your computer in %APPDATA%\vGlow\logs. Only when you enable face-detection debug mode does the Software also save cropped face images on your computer (deleted automatically, only the last 3 sessions are kept).
 4.3. Face images are personal data. You (or your organization) decide how the images of people on camera are processed and are responsible for complying with personal-data-protection laws. Before sending logs to anyone providing support, review them and remove unnecessary data.
-4.4. Update check: if enabled (on by default, can be turned off in menu ⋮ > Settings), the Software sends a request to GitHub at most once a day to read the latest version number. The request contains no personal data, images or settings; as with any Internet connection, GitHub sees your IP address.
+4.4. Checking for and installing updates: the Software never connects to the Internet on its own. Only when you click "Check for updates" (menu ⋮) does it read the latest release information from GitHub; only when you click "Download and install" does it download the installer from GitHub, verify the SHA-256 checksum published by GitHub and, after you confirm, run the installer. These requests contain no personal data, images or settings; as with any Internet connection, GitHub sees your IP address.
 
 5. NO WARRANTY AND LIMITATION OF LIABILITY
 5.1. The Software is provided "AS IS", without warranty of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or freedom from errors.
