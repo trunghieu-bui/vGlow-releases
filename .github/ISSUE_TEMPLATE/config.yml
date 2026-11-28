@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Tải bản mới nhất / Download the latest version
+    url: https://github.com/trunghieu-bui/vGlow-releases/releases/latest
+    about: Hãy thử bản mới nhất trước khi báo lỗi / Please try the latest version before reporting

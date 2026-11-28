@@ -1,0 +1,49 @@
+name: Báo lỗi / Bug report
+description: vGlow chạy sai, sập, giật hình... / vGlow misbehaves, crashes, stutters...
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn bạn đã báo lỗi. **Không** đăng thông tin cá nhân hay hình khuôn mặt của người khác.
+        Thanks for reporting. Please do **not** post personal data or other people's face images.
+  - type: input
+    id: version
+    attributes:
+      label: Phiên bản vGlow / vGlow version
+      description: Menu ⋮ → Giới thiệu / About
+      placeholder: "1.1.6"
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: Card đồ hoạ + driver / GPU + driver
+      placeholder: "RTX 4070, driver 572.xx"
+    validations:
+      required: true
+  - type: input
+    id: capture
+    attributes:
+      label: Capture card / camera + độ phân giải / resolution
+      placeholder: "Elgato 4K60 S+, 4K 30fps"
+  - type: dropdown
+    id: output
+    attributes:
+      label: Đầu ra đang dùng / Output in use
+      multiple: true
+      options: ["NDI", "Virtual Camera (OBS Virtual Camera)", "Chỉ xem trước / Preview only"]
+  - type: textarea
+    id: what
+    attributes:
+      label: Chuyện gì xảy ra? / What happened?
+      description: Các bước để gặp lại lỗi, bạn mong đợi gì / Steps to reproduce, what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Nhật ký / Logs
+      description: |
+        Menu ⋮ → Mở thư mục log (%APPDATA%\vGlow\logs). Đính kèm gui.log và source_1.log (kéo thả tệp vào đây).
+        Menu ⋮ → Open log folder. Attach gui.log and source_1.log (drag the files here).
