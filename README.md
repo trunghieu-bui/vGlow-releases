@@ -6,7 +6,7 @@ Bộ làm đẹp livestream 4K thời gian thực cho Windows: làm mịn da, ch
 
 ## Yêu cầu
 - Windows 10 / 11 64-bit
-- Card NVIDIA (khuyên dùng RTX) + driver mới nhất. Máy không có card NVIDIA vẫn chạy nhưng chậm ở 4K.
+- Card NVIDIA **RTX 3060 trở lên** (RTX 30 / 40 / 50) + **driver NVIDIA bản 570 trở lên**. Máy không có card NVIDIA vẫn chạy nhưng chậm ở 4K.
 - [NDI Runtime](https://ndi.link/NDIRedistV6) (miễn phí) để phát hình sang phần mềm livestream. vGlow sẽ nhắc nếu máy chưa cài.
 
 ## Cài đặt
@@ -35,7 +35,7 @@ Real-time 4K livestream beauty filter for Windows: skin smoothing, tone, highlig
 
 ### Requirements
 - Windows 10 / 11 64-bit
-- NVIDIA GPU (RTX recommended) with the latest driver. Without an NVIDIA GPU it still runs, but slowly at 4K.
+- NVIDIA **RTX 3060 or newer** (RTX 30 / 40 / 50) with **NVIDIA driver 570 or newer**. Without an NVIDIA GPU it still runs, but slowly at 4K.
 - [NDI Runtime](https://ndi.link/NDIRedistV6) (free) to send video to your streaming software. vGlow reminds you if it is missing.
 
 ### Install
